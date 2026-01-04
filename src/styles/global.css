@@ -1,0 +1,159 @@
+/* ==============================
+   RESET + BASE
+============================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eafaf1;
+  color: #444;
+  min-height: 100vh;
+}
+
+/* ==============================
+   CONTAINER
+============================== */
+.container {
+  padding: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #2ecc71;
+  padding: 14px 8px;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  opacity: 0.85;
+}
+
+/* ==============================
+   TITULOS
+============================== */
+h1, h2, h3 {
+  color: #27ae60;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* ==============================
+   FORMULÁRIOS
+============================== */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2ecc71;
+}
+
+/* ==============================
+   BOTÕES
+============================== */
+button {
+  width: 100%;
+  padding: 14px;
+  background-color: #2ecc71;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #27ae60;
+}
+
+/* ==============================
+   LINKS
+============================== */
+a {
+  color: #2ecc71;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   CARDS
+============================== */
+.card {
+  background-color: #ffffff;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card p {
+  margin-bottom: 10px;
+}
+
+/* ==============================
+   DASHBOARD LISTA
+============================== */
+.card a {
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* ==============================
+   ALERTAS SIMPLES
+============================== */
+.alert {
+  background-color: #ffffff;
+  border-left: 5px solid #2ecc71;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+
+/* ==============================
+   RESPONSIVO
+============================== */
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .navbar a {
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 16px;
+  }
+}

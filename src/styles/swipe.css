@@ -1,0 +1,46 @@
+
+.swipe-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6fff8;
+}
+
+.donation-card {
+  width: 90%;
+  max-width: 360px;
+  min-height: 420px;
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  animation: fadeUp .3s ease;
+}
+
+.donation-card h2 {
+  color: #2d6a4f;
+  margin-bottom: 12px;
+}
+
+.donation-card p {
+  color: #333;
+  line-height: 1.5;
+}
+
+.donation-tag {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #2d6a4f;
+  color: white;
+  font-size: 12px;
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+}
